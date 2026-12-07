@@ -1,0 +1,93 @@
+2026-12-06 17:53:49,383 [INFO] Starting Gemini extraction (334931 bytes, image/jpeg)
+2026-12-06 17:53:58,819 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/interactions "HTTP/1.1 200 OK"
+2026-12-06 17:53:58,830 [INFO] Extracted 40 songs (suggested_title='Billboard Alternative 11-27-2010')
+2026-12-06 17:57:32,192 [ERROR] HTTP Error for POST to https://api.spotify.com/v1/users/31ogk3nkapj5voch2cxw4ufg6ozm/playlists with Params: {} returned 403 due to Forbidden
+2026-12-06 18:04:00,835 [INFO] Starting Gemini extraction (334931 bytes, image/jpeg)
+2026-12-06 18:04:03,213 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-06 18:04:41,977 [INFO] Starting Gemini extraction (334931 bytes, image/jpeg)
+2026-12-06 18:04:48,583 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-06 18:05:22,934 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-06 18:05:54,652 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-06 18:06:25,294 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-06 18:07:00,107 [INFO] Starting Gemini extraction (334931 bytes, image/jpeg)
+2026-12-06 18:07:02,199 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-06 18:07:30,354 [INFO] Starting Gemini extraction (334931 bytes, image/jpeg)
+2026-12-06 18:07:33,282 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-06 18:07:35,402 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/interactions "HTTP/1.1 200 OK"
+2026-12-06 18:07:35,416 [INFO] Extracted 40 songs (suggested_title='Billboard Alternative 11-27-2010')
+2026-12-06 18:08:04,572 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-06 18:14:03,219 [INFO] Starting Gemini extraction (235607 bytes, image/jpeg)
+2026-12-06 18:14:09,027 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/interactions "HTTP/1.1 200 OK"
+2026-12-06 18:14:09,041 [INFO] Extracted 50 songs (suggested_title='R&R Alternative Top 12-06-2002')
+2026-12-06 18:15:27,866 [ERROR] Exception in callback _ProactorBasePipeTransport._call_connection_lost()
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost()>
+Traceback (most recent call last):
+  File "C:\Python315\Lib\asyncio\events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python315\Lib\asyncio\proactor_events.py", line 167, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-12-06 18:16:24,727 [INFO] Starting Gemini extraction (235607 bytes, image/jpeg)
+2026-12-06 18:16:27,234 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-06 18:17:10,983 [INFO] Starting Gemini extraction (235607 bytes, image/jpeg)
+2026-12-06 18:17:16,245 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/interactions "HTTP/1.1 200 OK"
+2026-12-06 18:17:16,262 [INFO] Extracted 50 songs (suggested_title='R&R Alternative Top 12-06-2002')
+2026-12-06 19:25:33,598 [INFO] Starting Gemini extraction (334931 bytes, image/jpeg)
+2026-12-06 19:25:40,157 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/interactions "HTTP/1.1 200 OK"
+2026-12-06 19:25:40,173 [INFO] Extracted 40 songs (suggested_title='Billboard Alternative 11-27-2010')
+2026-12-06 19:25:40,429 [ERROR] Failed to extract songs
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Roaming\Python\Python315\site-packages\spotipy\oauth2.py", line 562, in refresh_access_token
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python315\Lib\site-packages\requests\models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://accounts.spotify.com/api/token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Administrator\.gemini\antigravity\scratch\image-to-spotify-playlist\app.py", line 203, in <module>
+    _verify_track_cached(song.title, song.artist or "")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\.gemini\antigravity\scratch\image-to-spotify-playlist\app.py", line 93, in _verify_track_cached
+    cache[key] = match_song_in_spotify(
+                 ~~~~~~~~~~~~~~~~~~~~~^
+        sp, Song(title=clean_title, artist=clean_artist or None)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Administrator\.gemini\antigravity\scratch\image-to-spotify-playlist\main.py", line 208, in match_song_in_spotify
+    track = search_spotify_track(sp, song)
+  File "C:\Users\Administrator\.gemini\antigravity\scratch\image-to-spotify-playlist\main.py", line 190, in search_spotify_track
+    results = sp.search(q=query, type="track", limit=1)
+  File "C:\Users\Administrator\AppData\Roaming\Python\Python315\site-packages\spotipy\client.py", line 613, in search
+    return self._get(
+           ~~~~~~~~~^
+        "search", q=q, limit=limit, offset=offset, type=type, market=market
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Administrator\AppData\Roaming\Python\Python315\site-packages\spotipy\client.py", line 321, in _get
+    return self._internal_call("GET", url, payload, kwargs)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Roaming\Python\Python315\site-packages\spotipy\client.py", line 247, in _internal_call
+    headers = self._auth_headers()
+  File "C:\Users\Administrator\AppData\Roaming\Python\Python315\site-packages\spotipy\client.py", line 238, in _auth_headers
+    token = self.auth_manager.get_access_token(as_dict=False)
+  File "C:\Users\Administrator\AppData\Roaming\Python\Python315\site-packages\spotipy\oauth2.py", line 503, in get_access_token
+    token_info = self.validate_token(self.cache_handler.get_cached_token())
+  File "C:\Users\Administrator\AppData\Roaming\Python\Python315\site-packages\spotipy\oauth2.py", line 349, in validate_token
+    token_info = self.refresh_access_token(
+        token_info["refresh_token"]
+    )
+  File "C:\Users\Administrator\AppData\Roaming\Python\Python315\site-packages\spotipy\oauth2.py", line 570, in refresh_access_token
+    self._handle_oauth_error(http_error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Roaming\Python\Python315\site-packages\spotipy\oauth2.py", line 119, in _handle_oauth_error
+    raise SpotifyOauthError(
+    ...<3 lines>...
+    )
+spotipy.exceptions.SpotifyOauthError: error: invalid_client, error_description: Invalid client
